@@ -19,9 +19,9 @@ At bootup, the CPU is set in emulation mode
 ### Registers
 
 * P - [Status](#status-register) (8-bit)
-* A - [Accumulator](#accumulator-register) (8-bit/16-bit)
-* X - [Index X](#index-x-register) (8-bit/16-bit)
-* Y - [Index Y](#index-y-register) (8-bit/16-bit)
+* A - [Accumulator](#accumulator-register) (8-bit / 16-bit)
+* X - [Index X](#index-x-register) (8-bit / 16-bit)
+* Y - [Index Y](#index-y-register) (8-bit / 16-bit)
 * SP - [Stack Pointer](#stack-pointer-register) (8-bit)
 * DP - [Direct Page](#direct-page-register) (8-bit)
 * PC - [Program Counter](#program-counter-register) (16-bit)
@@ -30,7 +30,7 @@ At bootup, the CPU is set in emulation mode
 
 #### Status register
 
-The status register holds precious information about the execution of instructions, listed in the respective order:
+The status register holds precious information about the execution of instructions, the flags are listed in the respective order:
 
 * C - Carry
 * Z - Zero
