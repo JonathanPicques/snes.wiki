@@ -30,7 +30,7 @@ At bootup, the CPU is set in emulation mode
 
 #### Status register
 
-The processor status register holds precious information about the execution of instructions, listed in the respective order:
+The status register holds precious information about the execution of instructions, listed in the respective order:
 
 * C - Carry
 * Z - Zero
@@ -45,7 +45,7 @@ At bootup, the status register is set to ```#00101100``` (Flags set to ```$1```:
 
 #### Accumulator register
 
-The accumulator is used for math operations, it can either hold an operand or an arithmetic result
+The accumulator register is used for math operations, it can either hold an operand or an arithmetic result
 
 ``` asm
 CLC ; Clears the carry bit, as most arithmetic operations can be altered by the carry bit
