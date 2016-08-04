@@ -36,7 +36,7 @@ The status register holds precious information about the execution of instructio
 * Z - Zero
 * I - IRQ Disable
 * D - Decimal
-* X - Indexes size
+* X - Index size
 * M - Accumulator size
 * V - Overflow
 * N - Negative
@@ -51,6 +51,8 @@ The accumulator register is used for math operations, it can either hold an oper
 CLC ; Clears the carry bit, as most arithmetic operations can be altered by the carry bit
 ADC #20 ; Adds $20 to the accumulator
 ```
+
+// TODO: replace native/emulation mode by P.M and P.X flags
 
 In native mode, the accumulator is a 16-bit register "packed" into two bytes: ```A``` (8 lowest bits) and ```B``` (8 highest bits) and is often referred as ```Accumulator C```
 
