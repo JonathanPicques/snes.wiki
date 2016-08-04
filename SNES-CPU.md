@@ -4,6 +4,10 @@ The CPU of the Super Nintendo is the microprocessor [Ricoh 5A22](https://en.wiki
 
 ## 65C816 microprocessor
 
+The 65C816 is a [little endian](https://en.wikipedia.org/wiki/Endianness) microprocessor, meaning the least significant byte is at the lowest address
+
+e.g. ```$27```, represented in binary as ```00 10 01 11``` will be stored as ```11 01 10 00``` in memory
+
 ### Native and Emulation modes
 
 TODO: Explain native and emulation modes
@@ -31,6 +35,8 @@ The processor status register holds precious information about the execution of 
 * M - Accumulator size
 * V - Overflow
 * N - Negative
+
+At bootup, the status register is set to ```#00101100``` (Flags set to ```$1```: IRQ Disable, Indexes size and Accumulator size)
 
 #### Accumulator register
 
