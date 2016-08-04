@@ -4,29 +4,49 @@ The CPU of the Super Nintendo is the microprocessor [Ricoh 5A22](https://en.wiki
 
 ## 65C816 microprocessor
 
+### Native and Emulation modes
+
+TODO: Explain native and emulation modes
+
 ### Registers
 
-* [Status](#status-register) (8-bit)
-* [Accumulator](#accumulator-register) (8-bit/16-bit)
-* [Index X](#index-x-register) (8-bit/16-bit)
-* [Index Y](#index-y-register) (8-bit/16-bit)
-* [Stack Pointer](#stack-pointer-register) (8-bit)
-* [Direct Page](#direct-page-register) (8-bit)
-* [Program Counter](#program-counter-register) (16-bit)
-* [Program Bank](#program-bank-register) (8-bit)
+* P - [Status](#status-register) (8-bit)
+* A - [Accumulator](#accumulator-register) (8-bit/16-bit)
+* X - [Index X](#index-x-register) (8-bit/16-bit)
+* Y - [Index Y](#index-y-register) (8-bit/16-bit)
+* SP - [Stack Pointer](#stack-pointer-register) (8-bit)
+* DP - [Direct Page](#direct-page-register) (8-bit)
+* PC - [Program Counter](#program-counter-register) (16-bit)
+* PB - [Program Bank](#program-bank-register) (8-bit)
 
 #### Status register
 
-* Carry (C)
-* Zero (Z)
-* IRQ Disable (I)
-* Decimal (D)
-* Indexes size (X)
-* Accumulator size (A)
-* Overflow (V)
-* Negative (N)
+The processor status register holds precious information about the execution of instructions, listed in the respective order:
+
+* C - Carry
+* Z - Zero
+* I - IRQ Disable
+* D - Decimal
+* X - Indexes size
+* M - Accumulator size
+* V - Overflow
+* N - Negative
 
 #### Accumulator register
+
+The accumulator is used for math operations, it can either hold an operand or an arithmetic result
+
+``` asm
+CLC ; Clears the carry bit, as most arithmetic operations can be altered by the carry bit
+ADC #20 ; Adds $20 to the accumulator
+```
+
+In native mode, the accumulator is a 16-bit register "packed" into two bytes: ```A``` (8 lowest bits) and ```B``` (8 highest bits) and is often referred as ```Accumulator C```
+
+In emulation mode, the accumulator is a 8-bit register and is often referred as ```Accumulator A```
+
+At bootup, the accumulator register is set to ``` $0 ```
+
 #### Index X register
 #### Index Y register
 #### Stack Pointer register
