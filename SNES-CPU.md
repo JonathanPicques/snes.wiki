@@ -8,6 +8,8 @@ The 65C816 is a [little endian](https://en.wikipedia.org/wiki/Endianness) microp
 
 e.g. ```$27```, represented in binary as ```00 10 01 11``` will be stored as ```11 01 10 00``` in memory
 
+
+
 ### Native and Emulation modes
 
 TODO: Explain native and emulation modes
@@ -24,6 +26,7 @@ At bootup, the CPU is set in emulation mode
 * DP - [Direct Page](#direct-page-register) (8-bit)
 * PC - [Program Counter](#program-counter-register) (16-bit)
 * PB - [Program Bank](#program-bank-register) (8-bit)
+* E - [Emulation](#emulation-register) (8-bit)
 
 #### Status register
 
@@ -61,3 +64,18 @@ At bootup, the accumulator register is set to ``` $0 ```
 #### Direct Page register
 #### Program Counter register
 #### Program Bank register
+#### Emulation register
+
+The emulation register is an hidden bit in the CPU, it tells whether the CPU is in native mode or emulation mode
+
+One can only alter the emulation register with the ```XCE (eXchange Carry and Emulation bits)``` instruction that changes the native/emulation mode of the CPU
+
+``` asm
+SEC ; Sets the carry bit
+XCE ; Enables emulation mode
+
+---
+
+CLC; Clears the carry bit
+XCE ; Enables native mode
+```
