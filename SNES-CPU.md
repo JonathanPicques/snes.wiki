@@ -11,6 +11,7 @@ e.g. ```$27```, represented in binary as ```00 10 01 11``` will be stored as ```
 ### Native and Emulation modes
 
 TODO: Explain native and emulation modes
+
 At bootup, the CPU is set in emulation mode
 
 ### Registers
