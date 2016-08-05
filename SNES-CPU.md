@@ -61,7 +61,7 @@ ADC #20 ; Adds $20 to the accumulator.
 * Emulation mode
   * The accumulator is a 8-bit register and is often referred as **Accumulator A**.
 * Native mode
-  * The accumulator size can either be 8-bit or 16-bit depending on the Status Register Flag **[M](#status-register)**:
+  * The accumulator size can either be 8-bit or 16-bit depending on the Status Register Flag **[M](#status-register)**
     * If Flag **M** is set, then it is an 8-bit register (cf Emulation mode).
     * If Flag **M** is clear, it is a 16-bit register "packed" into two bytes: **A** (8 lowest bits) and **B** (8 highest bits) and is often referred as **Accumulator C**.
 
