@@ -65,7 +65,7 @@ ADC #20 ; Adds $20 to the accumulator.
     * If Flag **M** is set, it is an 8-bit register (cf Emulation mode).
     * If Flag **M** is clear, it is a 16-bit register "packed" into two bytes: **A** (8 lowest bits) and **B** (8 highest bits) and is often referred as **Accumulator C**.
 
-At bootup, the accumulator register is set to ```$0``` (and is 8-bit wide as the CPU starts in emulation mode) .
+At bootup, the accumulator register is set to ```$0``` (and is 8-bit wide as the CPU starts in emulation mode).
 
 #### Index X register
 #### Index Y register
@@ -75,7 +75,7 @@ At bootup, the accumulator register is set to ```$0``` (and is 8-bit wide as the
 #### Program Bank register
 #### Emulation register
 
-The emulation register is an hidden bit in the CPU, it tells whether the CPU is in native mode or emulation mode.
+The emulation register is an hidden bit in the CPU, it tells whether the CPU is in native or emulation mode.
 
 One can only alter the emulation register with the ```XCE (eXchange Carry and Emulation bits)``` instruction that changes the native/emulation mode of the CPU.
 
