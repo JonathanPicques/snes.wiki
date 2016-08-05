@@ -62,11 +62,14 @@ ADC #20 ; Adds $20 to the accumulator
 
 // TODO: replace native/emulation mode by P.M and P.X flags
 
-In native mode, the accumulator is a 16-bit register "packed" into two bytes: ```A``` (8 lowest bits) and ```B``` (8 highest bits) and is often referred as ```Accumulator C```
+* Emulation mode
+  * The accumulator is a 8-bit register and is often referred as **Accumulator A**
+* Native mode
+  * The accumulator size can either be 8-bit or 16-bit depending on the Status Register Flag **[M](#status-register)**:
+    * If Flag **M** is set, then it is an 8-bit register similar as in emulation mode
+    * If Flag **M** is clear, it is a 16-bit register "packed" into two bytes: **A** (8 lowest bits) and **B** (8 highest bits) and is often referred as **Accumulator C**
 
-In emulation mode, the accumulator is a 8-bit register and is often referred as ```Accumulator A```
-
-At bootup, the accumulator register is set to ``` $0 ```
+At bootup, the accumulator register is set to ```$0```
 
 #### Index X register
 #### Index Y register
