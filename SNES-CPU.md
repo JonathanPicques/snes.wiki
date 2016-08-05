@@ -20,7 +20,7 @@ The 65C816 features two modes of operation:
   * 212 opcodes and 69 instructions with 16 addressing modes
   * 8-bit arithmetic
 
-Most of the opcodes are shared between the two modes, the difference being on how many bytes they operate
+Most of the opcodes are shared between the two modes, the difference being on how many bytes they operate. In emulation mode, the native opcodes are noop.
 
 At bootup, the CPU is set in emulation mode, thus acting like a 6502
 
