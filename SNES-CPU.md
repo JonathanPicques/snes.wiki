@@ -60,8 +60,6 @@ CLC ; Clears the carry bit, as most arithmetic operations can be altered by the 
 ADC #20 ; Adds $20 to the accumulator
 ```
 
-// TODO: replace native/emulation mode by P.M and P.X flags
-
 * Emulation mode
   * The accumulator is a 8-bit register and is often referred as **Accumulator A**
 * Native mode
