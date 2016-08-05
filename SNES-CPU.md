@@ -12,9 +12,17 @@ e.g. ```$27```, represented in binary as ```00 10 01 11``` will be stored as ```
 
 ### Native and Emulation modes
 
-TODO: Explain native and emulation modes / 6502 subset
+The 65C816 features two modes of operation:
+* Native mode
+  * 256 opcodes for 92 instructions with 24 addressing modes
+  * 16-bit arithmetic
+* Emulation mode (acts like the [6502](https://en.wikipedia.org/wiki/MOS_Technology_6502) NES CPU)
+  * 212 opcodes and 69 instructions with 16 addressing modes
+  * 8-bit arithmetic
 
-At bootup, the CPU is set in emulation mode
+Most of the opcodes are shared between the two modes, the difference being on how many bytes they operate
+
+At bootup, the CPU is set in emulation mode, thus acting like a 6502
 
 ### Registers
 
