@@ -68,14 +68,26 @@ ADC #20 ; Adds $20 to the accumulator.
 At bootup, the accumulator register is set to ```$0``` (and is 8-bit wide as the CPU starts in emulation mode).
 
 #### Index X register
+
+At bootup, the index X register is set to ```$0```
+
 #### Index Y register
+
+At bootup, the index Y register is set to ```$0```
+
 #### Stack Pointer register
 
 At bootup, the stack pointer register is set to ```$1ff```
 
 #### Direct Page register
+
+At bootup, the direct page register is set to ```$0```
+
 #### Program Counter register
 #### Program Bank register
+
+At bootup, the program bank register is set to ```$0```
+
 #### Emulation register
 
 The emulation register is an hidden bit in the CPU, it tells whether the CPU is in native or emulation mode.
