@@ -70,6 +70,9 @@ At bootup, the accumulator register is set to ```$0``` (and is 8-bit wide as the
 #### Index X register
 #### Index Y register
 #### Stack Pointer register
+
+At bootup, the stack pointer register is set to ```$1ff```
+
 #### Direct Page register
 #### Program Counter register
 #### Program Bank register
