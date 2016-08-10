@@ -81,10 +81,14 @@ At bootup, the stack pointer register is set to ```$1ff```
 
 #### Direct Page register
 
+_Alias: DP register, D register_
+
 At bootup, the direct page register is set to ```$0```
 
 #### Program Counter register
 #### Program Bank register
+
+_Alias: PB register, K register_
 
 At bootup, the program bank register is set to ```$0```
 
