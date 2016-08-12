@@ -6,7 +6,7 @@ The CPU of the Super Nintendo is the microprocessor [Ricoh 5A22](https://en.wiki
 
 The 65C816 is a [little endian](https://en.wikipedia.org/wiki/Endianness) microprocessor, meaning the least significant byte is at the lowest address.
 
-e.g. ```$27```, represented in binary as ```00 10 01 11``` will be stored as ```11 01 10 00``` in memory.
+e.g. ```$56 ($ means hexadecimal)```, represented in binary as ```0101 0110``` will be stored as ```0110 0101``` in memory.
 
 ### Native and Emulation modes
 
