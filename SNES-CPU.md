@@ -29,7 +29,7 @@ At bootup, the CPU is set in emulation mode, thus acting like a 6502.
 * X - [Index X](#index-x-register) (8-bit / 16-bit).
 * Y - [Index Y](#index-y-register) (8-bit / 16-bit).
 * SP - [Stack Pointer](#stack-pointer-register) (8-bit).
-* DP - [Direct Page](#direct-page-register) (8-bit).
+* DP - [Direct Page](#direct-page-register) (16-bit).
 * PC - [Program Counter](#program-counter-register) (16-bit).
 * PB - [Program Bank](#program-bank-register) (8-bit).
 * E - [Emulation](#emulation-register) (8-bit).
