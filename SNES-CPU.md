@@ -77,7 +77,7 @@ At bootup, the index Y register is set to ```$0```
 
 #### Stack Pointer register
 
-At bootup, the stack pointer register is set to ```$1ff```
+At bootup, the stack pointer register is set to ```$100```
 
 #### Direct Page register
 
