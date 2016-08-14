@@ -54,7 +54,7 @@ At bootup, the status register is set to ```#00101100``` (Flags set to ```$1```:
 The accumulator register is used for math operations, it can either hold an operand or an arithmetic result.
 
 ``` asm
-CLC ; Clears the carry bit, as most arithmetic operations can be altered by the carry bit.
+CLC ; Clears the carry bit, most arithmetic operations are altered by the carry bit.
 ADC #20 ; Adds $20 to the accumulator.
 ```
 
