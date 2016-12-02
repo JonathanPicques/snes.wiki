@@ -47,7 +47,7 @@ The status register holds precious information about the execution of instructio
 * V - Overflow.
 * N - Negative.
 
-At bootup, the status register is set to ```#00101100``` (Flags set to ```$1```: IRQ Disable, Indexes size and Accumulator size).
+At bootup, the status register is set to ```#00101100``` (Flags set to ```$1```: IRQ Disable, Index size and Accumulator size).
 
 #### Accumulator register
 
@@ -69,9 +69,18 @@ At bootup, the accumulator register is set to ```$0``` (and is 8-bit wide as the
 
 #### Index X register
 
+Generally used in indexed X addressing modes, where the index is added to the effective address
+
+* Emulation mode
+ * The index is a 8-bit register
+* Native mode
+ * The index is a 16-bit register (switching from emulation mode to native mode set the 8 high order bits to zero).
+
 At bootup, the index X register is set to ```$0```
 
 #### Index Y register
+
+Same usage as [Index X](#index-x-register) for indexed Y addressing modes
 
 At bootup, the index Y register is set to ```$0```
 
